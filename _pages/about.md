@@ -25,6 +25,7 @@ My research interests lie in interactive world model and controllable video gene
 
 # 🔥 News
 
+- *Aug, 2026*: &nbsp; 😎😎 I started my PHD journey at HKUST!
 - *Jun, 2026*: &nbsp; 😎😎 I graduated from USTC!
 - *Mar, 2026*: &nbsp; 🥳🥳 I went to Wuhan to attend the VALSE 2026!
 - *Jan, 2026*: &nbsp;🎉🎉 I am honored as and an Outstanding Graduate of Anhui Province (**TOP 1%**) and an Outstanding Graduate (**TOP 10%**) of USTC in 2026!
@@ -44,7 +45,26 @@ My research interests lie in interactive world model and controllable video gene
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Submitting</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technological Report</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<h2> HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement</h2> 
+
+ **Yiyang Cai**, **Nan Chen**, Rongchang Xie, Junwen Pan, Chunyang Jiang, Cheng Chen,  Wen Zhou, Zhenbang Sun, Wenhan Luo
+
+<div class="periodical"><em>Submitting</em>
+</div>
+
+  <p>
+    <a href="https://yiyangcai.github.io/homie-page.github.io/">Project</a> | <a href="https://arxiv.org/pdf/2607.18217">Paper</a> |  <a href="https://github.com/YIYANGCAI/HOMIE"><img src="https://img.shields.io/github/stars/YIYANGCAI/HOMIE?style=social" alt="GitHub stars" style="vertical-align:middle; margin-top:-3px;" /> </a>
+
+  </p>
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technological Report</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 <h2> DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</h2> 
@@ -61,6 +81,8 @@ My research interests lie in interactive world model and controllable video gene
 
 </div>
 </div>
+
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images\long_animation.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
