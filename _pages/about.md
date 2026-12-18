@@ -65,6 +65,26 @@ My research interests lie in interactive world model and controllable video gene
 </div>
 
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/StreamingS2v.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<h2> StreamingR2V: Towards Long and Interactive Reference-to-Video Generation</h2> 
+
+ **Yiyang Cai**,  **Nan Chen** (co-first author), Rongchang Xie, Dengsheng Chen, Junwen Pan, Chunyang Jiang, Xinyu Liu, Zihao Wang, Chang Liu, Wenhan Luo, Yike Guo
+
+<div class="periodical"><em>ICLR 2027</em>
+</div>
+
+  <p>
+    <a href="https://sr2v-demo.github.io/">Project</a> | <a href="https://openreview.net/pdf?id=CU4qmjUYtR">Paper</a> 
+
+  </p>
+
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/homie.jpeg' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -253,7 +273,10 @@ Zhuowei Chen,  Mengqi Huang, **Nan Chen**, Zhendong Mao
 
 ## Internship
 
-- <strong>*2025.8 - now*, ByteDance</strong>.
+- <strong>*2026.12 - now*,  Tencent</strong>.
+
+
+- <strong>*2025.8 - 2026.11*, ByteDance</strong>.
 
   Research Intern mentored by <a href='https://scholar.google.com/citations?user=Ayl_VOEAAAAJ&hl=en'>Rongchang Xie</a> and <a href='https://scholar.google.com/citations?hl=en&user=YvgX3sUAAAAJ&view_op=list_works&sortby=pubdate'>Junwen Pan</a>.
 
