@@ -275,6 +275,8 @@ Zhuowei Chen,  Mengqi Huang, **Nan Chen**, Zhendong Mao
 
 - <strong>*2026.12 - now*,  Tencent</strong>.
 
+  Research Intern 
+
 
 - <strong>*2025.8 - 2026.11*, ByteDance</strong>.
 
