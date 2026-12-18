@@ -25,34 +25,54 @@ My research interests lie in interactive world model and controllable video gene
 
 # 🔥 News
 
-- *Aug, 2026*: &nbsp; 😎😎 I started my PHD journey at HKUST!
-- *Jun, 2026*: &nbsp; 😎😎 I graduated from USTC!
-- *Mar, 2026*: &nbsp; 🥳🥳 I went to Wuhan to attend the VALSE 2026!
-- *Jan, 2026*: &nbsp;🎉🎉 I am honored as and an Outstanding Graduate of Anhui Province (**TOP 1%**) and an Outstanding Graduate (**TOP 10%**) of USTC in 2026!
-- *Sep 18, 2025*: &nbsp;🎉🎉 Our paper Pro3D-Editor: A Progressive-Views Perspective for Consistent and Precise 3D Editing has been accepted by NIPS 2025!
+- *Dec, 2026*: &nbsp;🎉  DomainShuttle and StreamingR2V are accepted to ICLR 2027!
+- *Sep, 2026*: &nbsp;🎉  HOMIE is accepted to NeurIPS 2026!
+- *Aug, 2026*: &nbsp; 😎 I started my PHD journey at HKUST!
+- *Mar, 2026*: &nbsp; 🥳 I went to Wuhan to attend the VALSE 2026!
+- *Jan, 2026*: &nbsp;🎉 I am honored as and an Outstanding Graduate of Anhui Province (**TOP 1%**) and an Outstanding Graduate (**TOP 10%**) of USTC!
+- *Sep 18, 2025*: &nbsp;🎉 Our paper Pro3D-Editor is accepted by NIPS 2025!
 - *Aug, 2025*:  I joined ByteDance as a research intern mentored by <a href='https://scholar.google.com/citations?user=Ayl_VOEAAAAJ&hl=en'>Rongchang Xie</a> and <a href='https://scholar.google.com/citations?hl=en&user=YvgX3sUAAAAJ&view_op=list_works&sortby=pubdate'>Junwen Pan</a>.
-- *Jun 26, 2025*: &nbsp;🎉🎉 Our paper, "LongAnimation: Long Animation Generation with Dynamic Global-Local Memory" accepted by ICCV 2025!
-- *Mar 14, 2025*: &nbsp;🎉🎉 The paper of my co-author, Zhang Yiyang, and me, "PPT: A Minor Language News Recommendation Model via Cross-Lingual Preference Pattern Transfer", accepted by ACL **Main**!
-- *Jun, 2025*: &nbsp; 🥳🥳 I went to Zhuhai, Guangdong Province to attend the VALSE 2025!
-- *Feb 27, 2025*: &nbsp;🎉🎉 Our paper Dynamic Diffusion Transformer for Accurate Image Generation  has  been accepted by CVPR 2025!
-- *Dec 10, 2024*: &nbsp;🎉🎉 Our paper customcontrast: a multilevel contrastive perspective for subject-driven text-to-image customization has  been accepted by AAAI 2025!
-- *Mar, 2024*: &nbsp; 🥳🥳 I went to Chongqing to attend the VALSE 2024!
-- *Aug, 2023*: &nbsp; 😎😎 I started my postgraduate journey at USTC!
-- *Jun, 2023*: &nbsp; 😎😎 I graduated from XJTU!
+- *Jun 26, 2025*: &nbsp;🎉 Our paper LongAnimation is accepted by ICCV 2025!
+- *Mar 14, 2025*: &nbsp;🎉 The paper of my co-author, Zhang Yiyang, and me is accepted by ACL **Main**!
+- *Jun, 2025*: &nbsp; 🥳 I went to Zhuhai to attend the VALSE 2025!
+- *Feb 27, 2025*: &nbsp;🎉 Our paper Dynamic Diffusion Transformer for Accurate Image Generation  has  been accepted by CVPR 2025!
+- *Dec 10, 2024*: &nbsp;🎉 Our paper CustomContrast has  been accepted by AAAI 2025!
+- *Mar, 2024*: &nbsp; 🥳 I went to Chongqing to attend the VALSE 2024!
+- *Aug, 2023*: &nbsp; 😎 I started my postgraduate journey at USTC!
+- *Jun, 2023*: &nbsp; 😎 I graduated from XJTU!
 
 
 # 📝 Publications
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technological Report</div><img src='images/homie.jpeg' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<h2> DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</h2> 
+
+ **Nan Chen**,  **Yiyang Cai** (co-first author), Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhouwei Chen, Chang Liu, Zhenbang Sun, Wenhan Luo
+
+<div class="periodical"><em>ICLR 2027</em>
+</div>
+
+  <p>
+    <a href="https://cn-makers.github.io/DomainShuttle/">Project</a> | <a href="https://arxiv.org/pdf/2606.26058">Paper</a> |  <a href="https://github.com/HKUST-C4G/DomainShuttle"><img src="https://img.shields.io/github/stars/HKUST-C4G/DomainShuttle?style=social" alt="GitHub stars" style="vertical-align:middle; margin-top:-3px;" /> </a>
+
+  </p>
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/homie.jpeg' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 <h2> HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement</h2> 
 
  **Yiyang Cai**, **Nan Chen** (co-first author), Rongchang Xie, Junwen Pan, Chunyang Jiang, Cheng Chen,  Wen Zhou, Zhenbang Sun, Wenhan Luo
 
-<div class="periodical"><em>Submitting</em>
+<div class="periodical"><em>NeurIPS 2026</em>
 </div>
 
   <p>
@@ -64,23 +84,6 @@ My research interests lie in interactive world model and controllable video gene
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technological Report</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<h2> DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</h2> 
-
- **Nan Chen**,  **Yiyang Cai** (co-first author), Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhouwei Chen, Chang Liu, Zhenbang Sun, Wenhan Luo
-
-<div class="periodical"><em>Submitting</em>
-</div>
-
-  <p>
-    <a href="https://cn-makers.github.io/DomainShuttle/">Project</a> | <a href="https://arxiv.org/pdf/2606.26058">Paper</a> |  <a href="https://github.com/HKUST-C4G/DomainShuttle"><img src="https://img.shields.io/github/stars/HKUST-C4G/DomainShuttle?style=social" alt="GitHub stars" style="vertical-align:middle; margin-top:-3px;" /> </a>
-
-  </p>
-
-</div>
-</div>
 
 
 
