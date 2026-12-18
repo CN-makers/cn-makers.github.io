@@ -288,7 +288,7 @@ Zhuowei Chen,  Mengqi Huang, **Nan Chen**, Zhendong Mao
   
   <strong>First Founder </strong> of NobleAI Discussion Group
 
-  8,500 followers and 230,000 views.
+  9,000 followers and 260,000 views.
 
 - *2023.3 - 2023.8*, <strong> Beijing Research Institute of USTC Research Assistant. </strong> 
 
