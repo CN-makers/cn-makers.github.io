@@ -24,19 +24,18 @@ My research interests lie in interactive world model and controllable video gene
 
 
 # 🔥 News
-
 - *Dec, 2026*: &nbsp;🎉  DomainShuttle and StreamingR2V are accepted to ICLR 2027!
 - *Sep, 2026*: &nbsp;🎉  HOMIE is accepted to NeurIPS 2026!
 - *Aug, 2026*: &nbsp; 😎 I started my PHD journey at HKUST!
 - *Mar, 2026*: &nbsp; 🥳 I went to Wuhan to attend the VALSE 2026!
 - *Jan, 2026*: &nbsp;🎉 I am honored as and an Outstanding Graduate of Anhui Province (**TOP 1%**) and an Outstanding Graduate (**TOP 10%**) of USTC!
-- *Sep 18, 2025*: &nbsp;🎉 Our paper Pro3D-Editor is accepted by NIPS 2025!
+- *Sep, 2025*: &nbsp;🎉 Our paper Pro3D-Editor is accepted by NIPS 2025!
 - *Aug, 2025*:  I joined ByteDance as a research intern mentored by <a href='https://scholar.google.com/citations?user=Ayl_VOEAAAAJ&hl=en'>Rongchang Xie</a> and <a href='https://scholar.google.com/citations?hl=en&user=YvgX3sUAAAAJ&view_op=list_works&sortby=pubdate'>Junwen Pan</a>.
-- *Jun 26, 2025*: &nbsp;🎉 Our paper LongAnimation is accepted by ICCV 2025!
-- *Mar 14, 2025*: &nbsp;🎉 The paper of my co-author, Zhang Yiyang, and me is accepted by ACL **Main**!
+- *Jun, 2025*: &nbsp;🎉 Our paper LongAnimation is accepted by ICCV 2025!
+- *Mar, 2025*: &nbsp;🎉 The paper of my co-author, Zhang Yiyang, and me is accepted by ACL **Main**!
 - *Jun, 2025*: &nbsp; 🥳 I went to Zhuhai to attend the VALSE 2025!
-- *Feb 27, 2025*: &nbsp;🎉 Our paper Dynamic Diffusion Transformer for Accurate Image Generation  has  been accepted by CVPR 2025!
-- *Dec 10, 2024*: &nbsp;🎉 Our paper CustomContrast has  been accepted by AAAI 2025!
+- *Feb, 2025*: &nbsp;🎉 Our paper Dynamic Diffusion Transformer for Accurate Image Generation  has  been accepted by CVPR 2025!
+- *Dec, 2024*: &nbsp;🎉 Our paper CustomContrast has  been accepted by AAAI 2025!
 - *Mar, 2024*: &nbsp; 🥳 I went to Chongqing to attend the VALSE 2024!
 - *Aug, 2023*: &nbsp; 😎 I started my postgraduate journey at USTC!
 - *Jun, 2023*: &nbsp; 😎 I graduated from XJTU!
@@ -44,6 +43,24 @@ My research interests lie in interactive world model and controllable video gene
 
 # 📝 Publications
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/OnerWorld.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<h2> OnerWorld: Dynamic Reference-Anchored Video World Modeling</h2> 
+
+ **Nan Chen**,  **Yiyang Cai** (co-first author), Shiyue Zhang, Sheng Yu, Wen Zhou, Wenhan Luo
+
+<div class="periodical"><em>ICLR 2027</em>
+</div>
+
+  <p>
+     <a href="https://cn-makers.github.io/">Paper</a> 
+
+  </p>
+
+</div>
+</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
@@ -275,7 +292,7 @@ Zhuowei Chen,  Mengqi Huang, **Nan Chen**, Zhendong Mao
 
 - <strong>*2026.12 - now*,  Tencent</strong>.
 
-  Research Intern 
+  Research Intern mentored by <a href='http://thesouthfrog.com/about.me/'>Shengju Qian</a>
 
 
 - <strong>*2025.8 - 2026.11*, ByteDance</strong>.
