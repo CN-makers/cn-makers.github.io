@@ -44,14 +44,14 @@ My research interests lie in interactive world model and controllable video gene
 # 📝 Publications
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/OnerWorld.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/OnerWorld.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 <h2> OnerWorld: Dynamic Reference-Anchored Video World Modeling</h2> 
 
  **Nan Chen**,  **Yiyang Cai** (co-first author), Shiyue Zhang, Sheng Yu, Wen Zhou, Wenhan Luo
 
-<div class="periodical"><em>ICLR 2027</em>
+<div class="periodical"><em>Technical Report</em>
 </div>
 
   <p>
