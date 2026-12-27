@@ -66,7 +66,7 @@ My research interests lie in interactive world model and controllable video gene
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/DomainShuttle.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-<h2> DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</h2> 
+<h2> DomainShuttle:  Toward Generalizable Cross-Domain Subject-driven Video Generation</h2> 
 
  **Nan Chen**,  **Yiyang Cai** (co-first author), Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhouwei Chen, Chang Liu, Zhenbang Sun, Wenhan Luo
 
